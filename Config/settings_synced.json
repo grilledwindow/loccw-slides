@@ -1,0 +1,414 @@
+{
+	"categories": {
+		"song": {
+			"name": "category.song",
+			"icon": "song",
+			"default": true
+		},
+		"presentation": {
+			"name": "category.presentation",
+			"icon": "presentation",
+			"default": true
+		}
+	},
+	"drawSettings": {
+		"focus": {
+			"color": "#000000",
+			"opacity": 0.8,
+			"size": 300,
+			"radius": 50,
+			"glow": true,
+			"hold": false
+		}
+	},
+	"overlayCategories": {
+		"offers": {
+			"name": "category.offers",
+			"icon": "cash",
+			"default": true
+		},
+		"notice": {
+			"name": "category.notice",
+			"icon": "info",
+			"default": true
+		},
+		"visuals": {
+			"name": "category.visuals",
+			"icon": "star",
+			"default": true
+		}
+	},
+	"templateCategories": {
+		"song": {
+			"name": "category.song",
+			"icon": "song",
+			"default": true
+		},
+		"presentation": {
+			"name": "category.presentation",
+			"icon": "presentation",
+			"default": true
+		},
+		"scripture": {
+			"default": true,
+			"name": "category.scripture",
+			"icon": "scripture"
+		}
+	},
+	"styles": {
+		"default": {
+			"name": "Default",
+			"layers": [
+				"slide",
+				"overlays",
+				"background"
+			]
+		}
+	},
+	"profiles": {},
+	"timers": {
+		"default": {
+			"name": "05:00",
+			"type": "counter",
+			"start": 300,
+			"end": 0
+		}
+	},
+	"variables": {
+		"default": {
+			"name": "Number",
+			"type": "number"
+		}
+	},
+	"triggers": {
+		"a8457d40431": {
+			"name": "Test",
+			"type": "http",
+			"value": "clear"
+		}
+	},
+	"audioStreams": {},
+	"audioPlaylists": {},
+	"scriptures": {
+		"kjv": {
+			"name": "King James (Authorised) Version",
+			"api": true,
+			"id": "de4e12af7f28f599-02",
+			"copyright": "PUBLIC DOMAIN except in the United Kingdom, where a Crown Copyright applies to printing the KJV. See http://www.cambridge.org/about-us/who-we-are/queens-printers-patent"
+		},
+		"asv": {
+			"name": "The Holy Bible, American Standard Version",
+			"api": true,
+			"id": "06125adad2d5898a-01",
+			"copyright": "PUBLIC DOMAIN"
+		},
+		"web": {
+			"name": "World English Bible",
+			"api": true,
+			"id": "9879dbb7cfe39e4d-04",
+			"copyright": "PUBLIC DOMAIN"
+		},
+		"wmb": {
+			"name": "World Messianic Bible",
+			"api": true,
+			"id": "f72b840c855f362c-04",
+			"copyright": "PUBLIC DOMAIN"
+		},
+		"bsb": {
+			"name": "Berean Study Bible",
+			"api": true,
+			"id": "bba9f40183526463-01",
+			"copyright": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain"
+		}
+	},
+	"scriptureSettings": {
+		"template": "scripture",
+		"versesPerSlide": 3,
+		"verseNumbers": true,
+		"showVersion": false,
+		"showVerse": true,
+		"referenceDivider": ":",
+		"customText": "[reference]"
+	},
+	"groups": {
+		"break": {
+			"name": "break",
+			"default": true,
+			"color": "#AAAAAA"
+		},
+		"bridge": {
+			"name": "bridge",
+			"default": true,
+			"color": "#7fbbb3",
+			"shortcut": "B"
+		},
+		"chorus": {
+			"name": "chorus",
+			"default": true,
+			"color": "#e67e80",
+			"shortcut": "C"
+		},
+		"intro": {
+			"name": "intro",
+			"default": true,
+			"color": "#9da9a0"
+		},
+		"outro": {
+			"name": "outro",
+			"default": true,
+			"color": "#9da9a0",
+			"shortcut": "o"
+		},
+		"pre_chorus": {
+			"name": "pre_chorus",
+			"default": true,
+			"color": "#d699b6",
+			"shortcut": "p"
+		},
+		"tag": {
+			"name": "tag",
+			"default": true,
+			"color": "#83c092",
+			"shortcut": "t"
+		},
+		"verse": {
+			"name": "verse",
+			"default": true,
+			"color": "#dbbc7f",
+			"shortcut": "V"
+		},
+		"baafa601050": {
+			"name": "Verse2",
+			"color": "#dbbc7f",
+			"shortcut": "j"
+		},
+		"58b4a5be7f6": {
+			"name": "Verse3",
+			"color": "#dbbc7f",
+			"shortcut": "k"
+		},
+		"c8a159e5ab2": {
+			"name": "Verse4",
+			"color": "#dbbc7f",
+			"shortcut": "l"
+		},
+		"4f415dac055": {
+			"name": "Blank",
+			"color": "#d3c6aa",
+			"shortcut": "i"
+		},
+		"d4a1927db10": {
+			"name": "Chorus2",
+			"color": "#e67e80",
+			"shortcut": "x"
+		}
+	},
+	"midiIn": {
+		"c59113d6ba1": {
+			"name": "Start show",
+			"triggers": [
+				"start_show"
+			]
+		},
+		"b3406cc7a2c": {
+			"name": "clear",
+			"triggers": [
+				"clear_slide"
+			]
+		}
+	},
+	"emitters": {},
+	"playerVideos": {
+		"chosen": {
+			"name": "The Chosen Trailer",
+			"type": "youtube",
+			"id": "X-AJdKty74M"
+		},
+		"story": {
+			"name": "The Jesus Story",
+			"type": "youtube",
+			"id": "2Yvs-Pz8KK0"
+		},
+		"legacy": {
+			"name": "The Legacy of Adam",
+			"type": "youtube",
+			"id": "aPgbA6rVhWs"
+		},
+		"gospel": {
+			"name": "The Gospel Film",
+			"type": "youtube",
+			"id": "mIeRU12STNw"
+		},
+		"jesus": {
+			"name": "Jesus, Only Jesus",
+			"type": "vimeo",
+			"id": "426363743"
+		},
+		"messiah": {
+			"name": "Messiah",
+			"type": "vimeo",
+			"id": "144160599"
+		}
+	},
+	"videoMarkers": {},
+	"mediaTags": {},
+	"playerTags": {},
+	"actionTags": {},
+	"variableTags": {},
+	"customizedIcons": {
+		"disabled": [],
+		"svg": []
+	},
+	"companion": {},
+	"globalTags": {},
+	"globalRegexes": {},
+	"customMetadata": {
+		"disabled": [],
+		"custom": []
+	},
+	"effects": {
+		"ocean": {
+			"name": "Ocean",
+			"isDefault": true,
+			"placeUnderSlide": true,
+			"color": null,
+			"style": "",
+			"background": "linear-gradient(#003366, #001d3d)",
+			"items": [
+				{
+					"type": "stars",
+					"count": 800,
+					"size": 0.7,
+					"speed": 1
+				},
+				{
+					"type": "stars",
+					"count": 300,
+					"size": 1.2,
+					"speed": 1
+				},
+				{
+					"type": "wave",
+					"amplitude": 20,
+					"wavelength": 900,
+					"speed": 1,
+					"color": "rgba(10, 40, 90, 0.6)",
+					"offset": 0.19
+				},
+				{
+					"type": "wave",
+					"amplitude": 15,
+					"wavelength": 600,
+					"speed": 1.5,
+					"color": "rgba(40, 90, 140, 0.5)",
+					"offset": 0.17
+				},
+				{
+					"type": "wave",
+					"amplitude": 10,
+					"wavelength": 450,
+					"speed": 3,
+					"color": "rgba(80, 140, 200, 0.4)",
+					"offset": 0.15
+				},
+				{
+					"type": "wave",
+					"amplitude": 5,
+					"wavelength": 300,
+					"speed": 8,
+					"color": "rgba(150, 200, 255, 0.3)",
+					"offset": 0.13
+				}
+			]
+		},
+		"spotlights": {
+			"name": "Spotlights",
+			"isDefault": true,
+			"color": null,
+			"style": "",
+			"background": "",
+			"items": [
+				{
+					"type": "spotlight",
+					"x": 0.2,
+					"y": 0,
+					"length": 2000,
+					"baseWidth": 1000,
+					"color": "rgba(255, 255, 200, 0.6)",
+					"swayAmplitude": 1,
+					"swaySpeed": 1.8
+				},
+				{
+					"type": "spotlight",
+					"x": 0.4,
+					"y": 0,
+					"length": 2000,
+					"baseWidth": 1000,
+					"color": "rgba(255, 200, 207, 0.6)",
+					"swayAmplitude": 1.2,
+					"swaySpeed": 2
+				},
+				{
+					"type": "spotlight",
+					"x": 0.6,
+					"y": 0,
+					"length": 2000,
+					"baseWidth": 1000,
+					"color": "rgba(200, 208, 255, 0.6)",
+					"swayAmplitude": 1.2,
+					"swaySpeed": 2.1
+				},
+				{
+					"type": "spotlight",
+					"x": 0.8,
+					"y": 0,
+					"length": 2000,
+					"baseWidth": 1000,
+					"color": "rgba(234, 140, 255, 0.6)",
+					"swayAmplitude": 1,
+					"swaySpeed": 1.9
+				}
+			]
+		},
+		"rain": {
+			"name": "Rain",
+			"isDefault": true,
+			"color": null,
+			"style": "",
+			"background": "",
+			"items": [
+				{
+					"type": "rain",
+					"count": 300,
+					"speed": 10,
+					"length": 10,
+					"width": 1,
+					"color": "rgba(135,206,250,0.6)"
+				}
+			]
+		},
+		"fireworks": {
+			"name": "Fireworks",
+			"isDefault": true,
+			"color": null,
+			"style": "",
+			"background": "",
+			"items": [
+				{
+					"type": "fireworks",
+					"speed": 0.5,
+					"count": 50,
+					"size": 1.5
+				}
+			]
+		}
+	},
+	"deletedDefaults": {
+		"templates": [
+			"message",
+			"default"
+		],
+		"overlays": [],
+		"effects": []
+	}
+}

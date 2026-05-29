@@ -1,0 +1,78 @@
+{
+	"projects": {
+		"default": {
+			"name": "Example",
+			"created": 1640995200000,
+			"parent": "default",
+			"shows": [
+				{
+					"id": "default",
+					"index": 0
+				},
+				{
+					"id": "section",
+					"type": "section",
+					"name": "Example",
+					"notes": "Write notes here",
+					"index": 1
+				}
+			]
+		},
+		"463a07c058e": {
+			"name": "Church Camp 2026",
+			"created": 1779987640606,
+			"parent": "/",
+			"shows": [
+				{
+					"id": "a97e6",
+					"type": "section",
+					"name": "Welcome",
+					"notes": "",
+					"index": 0
+				},
+				{
+					"id": "d0d5a481416",
+					"index": 1,
+					"played": false
+				},
+				{
+					"id": "8adec945a4e",
+					"index": 2,
+					"layout": "9804216b598"
+				},
+				{
+					"id": "9c64d7e85ca",
+					"index": 3
+				},
+				{
+					"id": "d5e86",
+					"type": "section",
+					"name": "Session 2",
+					"notes": "",
+					"index": 4
+				},
+				{
+					"id": "f79df96d3c7",
+					"index": 5
+				},
+				{
+					"id": "9371c0ab4fb",
+					"index": 6
+				},
+				{
+					"id": "b07b5824c32",
+					"index": 7
+				}
+			],
+			"modified": 1779994193218,
+			"used": 1779987640606
+		}
+	},
+	"folders": {
+		"default": {
+			"name": "Meetings",
+			"parent": "/"
+		}
+	},
+	"projectTemplates": {}
+}
